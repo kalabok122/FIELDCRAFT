@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fieldcraft",
+  "version": "${version}",
+  "name": "FIELDCRAFT",
+  "description": "Industrial exploration, field research and mysterious discoveries.",
+  "authors": ["FIELDCRAFT Team"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.fieldcraft.Fieldcraft"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
